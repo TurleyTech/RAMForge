@@ -1,0 +1,12 @@
+DARK_BG = "#1a1a2e"
+CARD_BG = "#16213e"
+ACCENT = "#00d4ff"
+ACCENT_GREEN = "#00ff88"
+ACCENT_RED = "#ff4757"
+ACCENT_ORANGE = "#ffa502"
+TEXT_PRIMARY = "#ffffff"
+TEXT_SECONDARY = "#a0a0b0"
+FONT_LARGE = ("Segoe UI", 18, "bold")
+FONT_MEDIUM = ("Segoe UI", 13)
+FONT_SMALL = ("Segoe UI", 11)
+FONT_MONO = ("Consolas", 12)

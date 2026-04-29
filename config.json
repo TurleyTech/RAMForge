@@ -1,0 +1,14 @@
+{
+  "api_key": "",
+  "model": "claude-sonnet-4-6",
+  "theme": "dark",
+  "monitor_interval": 1.0,
+  "auto_clean_threshold": 90.0,
+  "auto_clean_enabled": false,
+  "routine_clean_enabled": false,
+  "routine_clean_interval_minutes": 30,
+  "leak_detection_window": 10,
+  "minimize_to_tray": true,
+  "start_minimized": false,
+  "log_level": "INFO"
+}

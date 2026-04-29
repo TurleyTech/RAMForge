@@ -1,0 +1,8 @@
+customtkinter>=5.2.2
+psutil>=7.0.0
+anthropic>=0.95.0
+pystray>=0.19.5
+Pillow>=12.0.0
+matplotlib>=3.10.0
+pydantic>=2.10.0
+scipy>=1.14.0
